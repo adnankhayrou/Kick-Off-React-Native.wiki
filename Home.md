@@ -1,0 +1,2 @@
+### Overview
+kickoff est une application pour suivre l'actualité du football, l'utilisateur peut connaitre les horaires des matchs et connaitre les détails des matchs, ainsi que rechercher les joueurs par son nom et voir leurs détails, Et il peut également sauvegarder ses matchs préférés dans la liste des favoris
